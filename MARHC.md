@@ -17,7 +17,7 @@ graph TD;
 
 ## Memoria de la tesis
 
-La memoria de la tesis se encuentra en el directorio [`memoria/`](../memoria/).
+La memoria de la tesis se encuentra en el directorio [`memoria/`](https://github.com/gandresAOQ/marhc/tree/main/memoria).
 
 ---
 
